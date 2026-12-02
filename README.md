@@ -1,4 +1,7 @@
 # Stocks 24h race bot
+[![Stocks 24h race bot](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![Rank](https://make.fun/badge/stocks-race-24h-20261202-0400/Urdemonlord/stocks-race/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![Reward](https://make.fun/badge/stocks-race-24h-20261202-0400/Urdemonlord/stocks-race/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 
 Race a tokenized stock trading bot live for 24 hours
 (`stocks-race-24h-20261202-0400`, $100 top 50).
